@@ -1,0 +1,19 @@
+{
+  "name": "@nexdeck/interaction-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*"
+  },
+  "nexdeck": {
+    "comment": "runtime.js is plain JavaScript: the editor imports it and the exporter inlines its source, so a condition true in preview is true in the exported deck.",
+    "internalDependencies": [
+      "@nexdeck/shared",
+      "@nexdeck/document-schema"
+    ]
+  }
+}

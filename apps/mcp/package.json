@@ -1,0 +1,24 @@
+{
+  "name": "@nexdeck/mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": { "nexdeck-mcp": "./dist/bin.js" },
+  "scripts": { "build": "vite build" },
+  "nexdeck": {
+    "internalDependencies": [
+      "@nexdeck/shared",
+      "@nexdeck/document-schema",
+      "@nexdeck/command-system",
+      "@nexdeck/exporter-core",
+      "@nexdeck/ai-tools",
+      "@nexdeck/node-workspace"
+    ]
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.6"
+  }
+}

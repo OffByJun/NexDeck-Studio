@@ -1,0 +1,3 @@
+@echos off
+
+pnpm dev

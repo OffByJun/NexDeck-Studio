@@ -1,0 +1,20 @@
+packages:
+  - 'apps/*'
+  - 'packages/*'
+  - 'plugins/*'
+
+# Packages allowed to run install scripts, as an explicit allow-list: electron
+# downloads its binary, esbuild unpacks its native binary, and electron-winstaller
+# needs its postinstall for Windows packaging. Everything else stays blocked.
+allowBuilds:
+  electron: true
+  esbuild: true
+  electron-winstaller: true
+
+# The repo lives on an exFAT volume, which cannot create symlinks. pnpm's
+# default isolated node_modules layout depends on them, so use the hoisted
+# linker. Workspace packages are still resolved through tsconfig paths and
+# bundler aliases, so this only changes the on-disk node_modules layout.
+nodeLinker: hoisted
+shamefullyHoist: true
+strictPeerDependencies: false

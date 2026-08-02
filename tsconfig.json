@@ -1,0 +1,49 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@nexdeck/shared": ["packages/shared/src/index.ts"],
+      "@nexdeck/shared/*": ["packages/shared/src/*"],
+      "@nexdeck/document-schema": ["packages/document-schema/src/index.ts"],
+      "@nexdeck/document-schema/*": ["packages/document-schema/src/*"],
+      "@nexdeck/document-core": ["packages/document-core/src/index.ts"],
+      "@nexdeck/document-core/*": ["packages/document-core/src/*"],
+      "@nexdeck/command-system": ["packages/command-system/src/index.ts"],
+      "@nexdeck/command-system/*": ["packages/command-system/src/*"],
+      "@nexdeck/history": ["packages/history/src/index.ts"],
+      "@nexdeck/history/*": ["packages/history/src/*"],
+      "@nexdeck/project-io": ["packages/project-io/src/index.ts"],
+      "@nexdeck/project-io/*": ["packages/project-io/src/*"],
+      "@nexdeck/layout-engine": ["packages/layout-engine/src/index.ts"],
+      "@nexdeck/layout-engine/*": ["packages/layout-engine/src/*"],
+      "@nexdeck/component-engine": ["packages/component-engine/src/index.ts"],
+      "@nexdeck/component-engine/*": ["packages/component-engine/src/*"],
+      "@nexdeck/animation-core": ["packages/animation-core/src/index.ts"],
+      "@nexdeck/animation-core/*": ["packages/animation-core/src/*"],
+      "@nexdeck/interaction-core": ["packages/interaction-core/src/index.ts"],
+      "@nexdeck/interaction-core/*": ["packages/interaction-core/src/*"],
+      "@nexdeck/data-core": ["packages/data-core/src/index.ts"],
+      "@nexdeck/data-core/*": ["packages/data-core/src/*"],
+      "@nexdeck/renderer-core": ["packages/renderer-core/src/index.ts"],
+      "@nexdeck/renderer-core/*": ["packages/renderer-core/src/*"],
+      "@nexdeck/exporter-core": ["packages/exporter-core/src/index.ts"],
+      "@nexdeck/exporter-core/*": ["packages/exporter-core/src/*"],
+      "@nexdeck/ai-tools": ["packages/ai-tools/src/index.ts"],
+      "@nexdeck/ai-tools/*": ["packages/ai-tools/src/*"],
+      "@nexdeck/node-workspace": ["packages/node-workspace/src/index.ts"],
+      "@nexdeck/node-workspace/*": ["packages/node-workspace/src/*"],
+      "@nexdeck/ui": ["packages/ui/src/index.ts"],
+      "@nexdeck/ui/*": ["packages/ui/src/*"]
+    }
+  },
+  "include": [
+    "packages/*/src/**/*.ts",
+    "packages/*/src/**/*.tsx",
+    "packages/*/src/**/*.js",
+    "apps/*/src/**/*",
+    "apps/*/electron/**/*",
+    "tests/**/*"
+  ],
+  "exclude": ["**/node_modules", "**/dist", "**/out", "**/release"]
+}
